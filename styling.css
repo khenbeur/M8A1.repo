@@ -31,7 +31,7 @@ body {
     padding: 12px;
 }
 
-.color-box {
+.color-box, .box1, .box2, .box3, .box4 {
     margin: 12px;
     padding-top: 30px;
     padding-right: 30px;
@@ -73,6 +73,7 @@ body {
     font-size: 22px;
     border: 4px solid green;
     box-shadow: #111 4px 4px 0px 0px;
+    border-radius: 10px;
 }
 /* Q3 round image*/
 .rounded-image {
@@ -82,6 +83,7 @@ body {
     height: 400px;
     object-fit: cover;
     border: 4px transparent solid;
+    
     
 }
 /* Q4 change properties*/
