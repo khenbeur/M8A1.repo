@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.navbar {
+    background-color: #006400;
+    overflow: hidden;
+}
+
+.navbar a {
+    float: left;
+    color: white;
+    text-align: center;
+    padding: 10px 16px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.navbar ahover {
+    background-color: #004d00;
+}
+
+.h3 {
+    margin: 20px;
+    border-bottom: 1px solid green;
+}
+/*Q2 box style*/
+.boxes {
+    padding: 12px;
+}
+
+.color-box {
+    margin: 12px;
+    padding-top: 30px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    padding-left: 0px;
+    box-sizing: border-box;
+    background-color: white;
+    border: 5px solid transparent;
+    font-size: 22px;
+    font-weight: 1000;
+    color: #111;
+}
+
+.box1 {
+    border-color: cyan;
+
+}
+
+.box2 {
+    border-top-color: cyan;
+    border-bottom-color: cyan;
+    border-right-color: magenta;
+    border-left-color: magenta;
+
+}
+
+.box3 {
+    border-top-color: cyan;
+    border-bottom-color: cyan;
+    border-right-color: blue;
+    border-left-color: magenta;
+
+}
+
+.box4 {
+    background: green;
+    color: white;
+    padding: 30px;
+    font-size: 22px;
+    border: 4px solid green;
+    box-shadow: #111 4px 4px 0px 0px;
+}
+/* Q3 round image*/
+.rounded-image {
+    
+    border-radius: 50%;
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border: 4px transparent solid;
+    
+}
+/* Q4 change properties*/
+.h1 {
+    
+    color: green;
+    text-shadow: #000 2px 2px 4px;
+    text-decoration: underline green;
+    font-size: 40px;
+    text-align: center;
+    
+}
+
+.div, .div2, .div3 {
+    color: white;
+    margin: 20px;
+    padding: 15px;
+    border: 1px solid #000;
+    border-radius: 8px;
+    background-color: #004d00;
+}
+.div {
+    width: 100%;
+    text-align: center;   
+}
+.div2 {
+    width: 70%;
+    text-align: left;
+}
+.div3 {
+    width: 30%;
+    text-align: right;
+}
+.div4 {
+    text-decoration: double;
+}
+/* Q5 page */
+
+
+.boxOne {
+    color: white;
+    text-shadow: #000 1px 1px 2px;
+    background-color: cyan;
+    background-size: 200px;
+    padding: 8px;
+    width: 50%;
+}
+.boxTwo { 
+    border: 3px solid white;
+    border-width: 3px;
+    text-align: center;
+}
+.boxTwo p {
+    margin: 0px;
+    
+}
+.boxThree {
+    background-image: url('images/download (1).jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 3px solid white;
+    border-width: 2px;
+    margin-top: 5px;
+    height: 350px;
+    background-position: center;
+}
