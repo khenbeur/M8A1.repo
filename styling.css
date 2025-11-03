@@ -150,3 +150,17 @@ body {
     height: 350px;
     background-position: center;
 }
+/*Q6 banana apples*/
+.apples {
+    color: red;
+}
+.bananas {
+    color: yellow;
+}
+.body {
+    background-image: url('images/download (1).jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+}
